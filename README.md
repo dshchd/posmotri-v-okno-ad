@@ -1,1 +1,1 @@
-[https://github.com/dshchd/posmotri-v-okno-ad](https://github.com/dshchd/posmotri-v-okno-ad)
+https://github.com/dshchd/posmotri-v-okno-ad
